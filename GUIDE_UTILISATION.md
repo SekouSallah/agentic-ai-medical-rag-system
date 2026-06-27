@@ -4,7 +4,7 @@
 
 ### 1. Cloner le repository
 ```bash
-cd TP6
+cd agentic-ai-final-exam
 ```
 
 ### 2. Installation automatique
@@ -15,8 +15,8 @@ chmod +x install.sh
 
 ### 3. Configuration
 ```bash
-# Éditer .env avec votre clé OpenAI
-# OPENAI_API_KEY=sk-...
+# Éditer .env avec votre clé GROQ
+# GROQ_API_KEY=sk-...
 nano .env
 ```
 
@@ -91,7 +91,7 @@ with open('data/evaluation_results.json') as f:
 
 Éditer `.env`:
 ```env
-OPENAI_MODEL=gpt-4-turbo-preview  # ou gpt-3.5-turbo pour plus rapide
+GROQ_MODEL=grok-1
 TEMPERATURE=0.7
 MAX_TOKENS=2048
 ```
@@ -111,7 +111,7 @@ python scripts/load_data.py
 ## 📁 Structure des Fichiers
 
 ```
-TP6/
+agentic-ai-final-exam/
 ├── main.py                 # Point d'entrée principal
 ├── verify_system.py        # Script de vérification
 ├── demo.ipynb             # Notebook de démonstration
@@ -212,11 +212,11 @@ print(f"Pertinence: {stats['average_relevance_score']:.2f}")
 
 ## 🐛 Dépannage
 
-### L'API OpenAI n'est pas reconnue
+### Vérifier la connectivité Groq
 
 ```bash
 # Vérifier .env
-cat .env | grep OPENAI_API_KEY
+cat .env | grep GROQ_API_KEY
 
 # Recharger l'environnement
 source .venv/bin/activate
@@ -234,8 +234,8 @@ python verify_system.py
 ### Performances lentes
 
 ```bash
-# Vérifier la connectivité OpenAI
-python -c "from src.core.config import llm_config; print(llm_config.llm_config.model_name)"
+# Vérifier la connectivité GROQ
+python -c "from src.core.config import llm_config; print(type(llm_config.get_model()).__name__)"
 
 # Réduire la température pour réponses plus rapides
 # Éditer .env: TEMPERATURE=0.3
@@ -254,7 +254,7 @@ python -c "from sentence_transformers import SentenceTransformer; SentenceTransf
 ## 📚 Ressources Supplémentaires
 
 - **LangGraph Docs**: https://langchain-ai.github.io/langgraph/
-- **OpenAI API**: https://platform.openai.com/docs
+- **Groq Docs**: https://docs.groq.ai
 - **Medical Terminology**: https://en.wikipedia.org/wiki/Medical_terminology
 
 ## 💬 Support
@@ -275,4 +275,4 @@ Pour questions ou problèmes:
 
 **Version**: 0.1.0  
 **Dernière mise à jour**: Juin 2026  
-**Auteur**: Sekou Sallah
+**Auteur**: Sekou Sow

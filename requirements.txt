@@ -1,0 +1,24 @@
+# Core libraries
+langchain>=0.1.0
+langchain-groq>=0.2.0
+langgraph>=0.0.40
+langgraph-cli[inmem]>=0.2.0
+
+# Embeddings & Vector DB
+sentence-transformers>=2.2.0
+chromadb>=0.4.0
+# faiss-cpu is optional on macOS/arm; install via conda if needed:
+# faiss-cpu>=1.7.0
+
+# Data & Database
+sqlalchemy>=2.0.0
+# Use Python stdlib sqlite3; optional pysqlite3-binary kept out for broad CPython compatibility
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+ipykernel>=7.0.0
+tiktoken>=0.5.0
+requests>=2.31.0
+httpx>=0.24.0

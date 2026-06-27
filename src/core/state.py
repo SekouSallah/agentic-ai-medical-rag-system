@@ -1,6 +1,6 @@
 """State management for medical RAG agent."""
 
-from typing import Annotated, Sequence, List
+from typing import Annotated, Sequence, List, Any, Optional
 from dataclasses import dataclass, field
 from datetime import datetime
 from pydantic import BaseModel
@@ -48,9 +48,9 @@ class RetrievalResult(BaseModel):
 class ToolResponse(BaseModel):
     """Response from tool execution."""
     tool_name: str
-    result: any
+    result: Any
     success: bool
-    error: str = None
+    error: Optional[str] = None
 
 
 class AgentResponse(BaseModel):

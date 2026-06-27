@@ -1,6 +1,6 @@
 # Rapport d'Évaluation - Medical RAG Agentic System
 
-**Auteur**: Sekou Sallah  
+**Auteur**: Sekou Sow  
 **Date**: Juin 2026  
 **Cours**: Agentic AI - Master 1  
 **Établissement**: ENSET Mohammedia
@@ -34,7 +34,7 @@ Le projet vise à développer un système RAG (Retrieval-Augmented Generation) a
 - **SQLite**: Base de données structurée
 - **SentenceTransformer**: Embeddings texte
 - **Chromadb**: Vector database pour recherche sémantique
-- **OpenAI GPT-4**: Modèle de langage
+- **Grok (GROQ)**: Modèle de langage
 
 ---
 

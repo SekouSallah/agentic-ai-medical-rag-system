@@ -7,18 +7,19 @@ requires-python = ">=3.10"
 dependencies = [
     # LLM & LangGraph
     "langchain>=0.1.0",
-    "langchain-openai>=0.1.0",
     "langgraph>=0.0.40",
     "langgraph-cli[inmem]>=0.2.0",
     
     # Embeddings & Vector DB
     "sentence-transformers>=2.2.0",
     "chromadb>=0.4.0",
-    "faiss-cpu>=1.7.0",
+    # faiss-cpu is optional on some platforms; install separately if needed
+    # "faiss-cpu>=1.7.0",
     
     # Data & Database
     "sqlalchemy>=2.0.0",
-    "sqlite3-python>=1.0.0",
+    # rely on stdlib sqlite3; keep pysqlite3-binary out for wide Python ABI compatibility
+    # "pysqlite3-binary>=0.4.0",
     "pandas>=2.0.0",
     
     # Utilities
@@ -32,4 +33,4 @@ dependencies = [
 ]
 
 [tool.uv]
-python-version = "3.10"
+# removed python-version to be compatible with modern installers

@@ -34,17 +34,14 @@ class MedicalTools:
         """Search for diseases by name or description."""
         with db_manager.get_session() as session:
             from src.db.models import Disease
+            from sqlalchemy import or_
             
-            # Search by name
             results = session.query(Disease).filter(
-                Disease.name.ilike(f'%{query}%')
+                or_(
+                    Disease.name.ilike('%' + query + '%'),
+                    Disease.description.ilike('%' + query + '%')
+                )
             ).limit(limit).all()
-            
-            # If no results, search in description
-            if not results:
-                results = session.query(Disease).filter(
-                    Disease.description.ilike(f'%{query}%')
-                ).limit(limit).all()
             
             return [
                 {
@@ -64,7 +61,7 @@ class MedicalTools:
             from src.db.models import Disease
             
             disease = session.query(Disease).filter(
-                Disease.name.ilike(disease_name)
+                Disease.name.ilike('%' + disease_name + '%')
             ).first()
             
             if not disease:
@@ -89,7 +86,7 @@ class MedicalTools:
             from src.db.models import Symptom
             
             results = session.query(Symptom).filter(
-                Symptom.name.ilike(f'%{query}%')
+                Symptom.name.ilike('%' + query + '%')
             ).limit(limit).all()
             
             return [
@@ -112,8 +109,9 @@ class MedicalTools:
             disease_matches = {}
             
             for symptom_name in symptoms:
+                # Safe: use ilike with string concatenation (auto-escaped by SQLAlchemy)
                 symptom = session.query(Symptom).filter(
-                    Symptom.name.ilike(symptom_name)
+                    Symptom.name.ilike('%' + symptom_name + '%')
                 ).first()
                 
                 if symptom:
@@ -141,10 +139,13 @@ class MedicalTools:
         """Search for medications."""
         with db_manager.get_session() as session:
             from src.db.models import Medication
+            from sqlalchemy import or_
             
             results = session.query(Medication).filter(
-                (Medication.name.ilike(f'%{query}%')) |
-                (Medication.generic_name.ilike(f'%{query}%'))
+                or_(
+                    Medication.name.ilike('%' + query + '%'),
+                    Medication.generic_name.ilike('%' + query + '%')
+                )
             ).limit(limit).all()
             
             return [
@@ -166,7 +167,7 @@ class MedicalTools:
             from src.db.models import Medication
             
             med = session.query(Medication).filter(
-                Medication.name.ilike(medication_name)
+                Medication.name.ilike('%' + medication_name + '%')
             ).first()
             
             if not med:

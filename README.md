@@ -1,8 +1,8 @@
 # Medical RAG Agentic System
 
-A professional **Retrieval-Augmented Generation (RAG)** system with agentic capabilities for the medical domain using LangGraph.
+A professional Retrieval-Augmented Generation (RAG) system with agentic capabilities for the medical domain using LangGraph.
 
-## 🎯 Overview
+## Overview
 
 This project implements an intelligent medical assistant capable of:
 - **Retrieving** relevant medical knowledge from a database
@@ -10,7 +10,7 @@ This project implements an intelligent medical assistant capable of:
 - **Reasoning** through complex medical queries
 - **Planning** tool usage and information gathering
 
-## 📋 Architecture
+## Architecture
 
 ### Components
 
@@ -39,30 +39,29 @@ This project implements an intelligent medical assistant capable of:
      4. **Generate**: Produce comprehensive response
      5. **Validate**: Quality assurance and confidence scoring
 
-## 🚀 Quick Start
+## Quick start
 
 ### Prerequisites
 - Python 3.10+
-- OpenAI API key
+- GROQ API key (required)
 
 ### Installation
 
 ```bash
 # Clone repository
-cd TP6
+cd agentic-ai-final-exam
 
 # Setup virtual environment
 python3.10 -m venv .venv
 source .venv/bin/activate
 
 # Install dependencies
-uv pip install -e .
+pip install -r requirements.txt
 
 # Configure environment
-cp .env.example .env
-# Edit .env with your OpenAI API key
+cp .env .env.local
+# Edit .env.local and set GROQ_API_KEY, then save as .env
 ```
-
 ### Initialize System
 
 ```bash
@@ -75,7 +74,7 @@ This will:
 3. Build vector embeddings
 4. Launch interactive mode
 
-## 💻 Usage
+## Usage
 
 ### Interactive Mode
 
@@ -107,7 +106,7 @@ evaluator = EvaluationFramework(agent)
 results = evaluator.run_full_evaluation()
 ```
 
-## 📊 Evaluation Metrics
+## Evaluation metrics
 
 The system is evaluated on:
 
@@ -116,10 +115,10 @@ The system is evaluated on:
 - **Relevance**: Quality of retrieved documents and responses
 - **Source Coverage**: Number and diversity of sources used
 
-## 📁 Project Structure
+## Project structure
 
 ```
-TP6/
+agentic-ai-final-exam/
 ├── src/
 │   ├── core/           # Core system (LLM, embeddings, state)
 │   ├── db/             # Database models and management
@@ -135,14 +134,14 @@ TP6/
 └── README.md           # This file
 ```
 
-## 🔧 Configuration
+## Configuration
 
-Edit `.env` to customize:
+Edit `.env` to customize. Set GROQ_API_KEY to use Grok.
 
 ```env
-# OpenAI
-OPENAI_API_KEY=your_key
-OPENAI_MODEL=gpt-4-turbo-preview
+# GROQ
+GROQ_API_KEY=your_groq_key
+GROQ_MODEL=grok-1
 
 # Database
 DB_PATH=data/medical_knowledge.db
@@ -155,7 +154,6 @@ EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 TEMPERATURE=0.7
 MAX_TOKENS=2048
 ```
-
 ## 📈 Performance
 
 ### System Statistics
@@ -214,7 +212,7 @@ Response
 - **SQLAlchemy**: ORM for database
 - **SentenceTransformer**: Text embeddings
 - **Chromadb**: Vector database
-- **OpenAI**: GPT-4 models
+- **Grok (GROQ)**: Grok models
 
 ## 🧪 Testing
 
@@ -244,10 +242,3 @@ python main.py  # Type 'eval' at prompt
 
 ## 📄 License
 
-Personal Project - ENSET Mohammedia
-
----
-
-**Author**: Sekou Sallah  
-**Created**: June 2026  
-**Course**: Agentic AI - Master 1

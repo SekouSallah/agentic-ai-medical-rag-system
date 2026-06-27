@@ -1,7 +1,7 @@
 """Medical RAG Agentic System Package."""
 
 __version__ = "0.1.0"
-__author__ = "Sekou Sallah"
+__author__ = "Sekou Sow"
 __description__ = "Agentic RAG System for Medical Domain using LangGraph"
 
 from src.graph.agent import MedicalRAGAgent

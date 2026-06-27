@@ -1,0 +1,334 @@
+{
+  "simple_queries": {
+    "query_type": "simple",
+    "total_queries": 10,
+    "queries": [
+      {
+        "query": "What is diabetes?",
+        "response_preview": "Diabetes is a metabolic disorder characterized by high blood glucose levels. According to the provided medical knowledge, Type 2 Diabetes (ICD Code: E...",
+        "confidence": 1.0,
+        "processing_time_ms": 2235.76,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1797,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "Define fever",
+        "response_preview": "Fever, also known as pyrexia, is a rise in body temperature above the normal range, typically above 98.6\u00b0F (37\u00b0C). It is a common symptom of various m...",
+        "confidence": 1.0,
+        "processing_time_ms": 1973.37,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1559,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "What is pneumonia?",
+        "response_preview": "Pneumonia is an infection that causes inflammation of the air sacs in the lungs, according to our medical knowledge base (ICD Code: J12-J18). This inf...",
+        "confidence": 1.0,
+        "processing_time_ms": 1568.32,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1722,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "What does asthma mean?",
+        "response_preview": "Asthma is a chronic respiratory disease characterized by inflammation, airway obstruction, and spasm of the bronchial tubes, which can cause recurring...",
+        "confidence": 1.0,
+        "processing_time_ms": 1498.37,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1323,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "Explain hypertension",
+        "response_preview": "Hypertension, also known as high blood pressure, is a medical condition characterized by elevated blood pressure in the arteries. It is a significant ...",
+        "confidence": 1.0,
+        "processing_time_ms": 1691.22,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1478,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "What are antibiotics?",
+        "response_preview": "Antibiotics are medications used to treat bacterial infections by either killing or inhibiting the growth of bacteria. They are a crucial part of phar...",
+        "confidence": 1.0,
+        "processing_time_ms": 2163.3,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1636,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "Define inflammation",
+        "response_preview": "Inflammation is a complex biological response to injury or infection, characterized by redness, heat, swelling, and pain. According to medical knowled...",
+        "confidence": 1.0,
+        "processing_time_ms": 1649.74,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1484,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "What is a vaccine?",
+        "response_preview": "A vaccine is a type of biological preparation that provides active acquired immunity to a particular infectious disease. Vaccines typically contain a ...",
+        "confidence": 1.0,
+        "processing_time_ms": 1498.54,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1416,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "What is cholesterol?",
+        "response_preview": "Cholesterol is a type of lipid, or fat, that is essential for various bodily functions, including the production of cell membranes, hormones, and vita...",
+        "confidence": 1.0,
+        "processing_time_ms": 1867.89,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1278,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "Define anemia?",
+        "response_preview": "Anemia is a medical condition characterized by a low red blood cell count or hemoglobin level, leading to insufficient oxygen delivery to tissues. Thi...",
+        "confidence": 1.0,
+        "processing_time_ms": 1653.99,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1065,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      }
+    ],
+    "statistics": {
+      "average_time_ms": 1780.05,
+      "average_confidence": 1.0,
+      "average_relevance_score": 0.9,
+      "total_time_ms": 17800.5
+    }
+  },
+  "complex_queries": {
+    "query_type": "complex",
+    "total_queries": 10,
+    "queries": [
+      {
+        "query": "I have persistent fever, cough, and chest pain for 3 days. What could be the diagnosis and what medications might be prescribed?",
+        "response_preview": "Based on the symptoms you've described, such as persistent fever, cough, and chest pain for 3 days, it's possible that you might be experiencing a res...",
+        "confidence": 1.0,
+        "processing_time_ms": 2146.5,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1859,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "Compare the symptoms of common cold and pneumonia, and explain why pneumonia is more dangerous",
+        "response_preview": "**Comparing Symptoms of Common Cold and Pneumonia**\n\nThe common cold and pneumonia are two distinct respiratory infections with different levels of se...",
+        "confidence": 1.0,
+        "processing_time_ms": 2866.91,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 2864,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.7,
+          "completeness_score": 0.9,
+          "relevance_score": 0.8
+        }
+      },
+      {
+        "query": "A patient has fever and weakness. Analyze the possible diseases and recommend which doctor to visit",
+        "response_preview": "Based on the symptoms of fever and weakness, there are several possible diseases that could be considered. According to the medical knowledge base, **...",
+        "confidence": 1.0,
+        "processing_time_ms": 1869.26,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1853,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "What are the contraindications and side effects of Amoxicillin, and who should avoid taking it?",
+        "response_preview": "**Amoxicillin Contraindications and Side Effects**\n\nAmoxicillin is a beta-lactam antibiotic commonly used to treat bacterial infections. According to ...",
+        "confidence": 1.0,
+        "processing_time_ms": 2228.18,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 2063,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.7,
+          "completeness_score": 0.9,
+          "relevance_score": 0.8
+        }
+      },
+      {
+        "query": "Explain the relationship between diabetes and cardiovascular diseases, and what preventive measures exist",
+        "response_preview": "**Understanding the Relationship between Diabetes and Cardiovascular Diseases**\n\nDiabetes, particularly Type 2 diabetes (as per the knowledge base, IC...",
+        "confidence": 1.0,
+        "processing_time_ms": 2642.81,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 3149,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.7,
+          "completeness_score": 0.9,
+          "relevance_score": 0.8
+        }
+      },
+      {
+        "query": "I'm experiencing shortness of breath and chest discomfort. What are the possible causes and when should I seek emergency care?",
+        "response_preview": "I'm here to help you with your concerns about shortness of breath and chest discomfort. Based on the information available to me, there are several po...",
+        "confidence": 1.0,
+        "processing_time_ms": 4423.0,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 2035,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.7,
+          "completeness_score": 0.9,
+          "relevance_score": 0.8
+        }
+      },
+      {
+        "query": "How does the immune system respond to bacterial infections like pneumonia?",
+        "response_preview": "The immune system plays a crucial role in responding to bacterial infections like pneumonia. When bacteria enter the lungs, the immune system recogniz...",
+        "confidence": 1.0,
+        "processing_time_ms": 6284.85,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 2158,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.7,
+          "completeness_score": 0.9,
+          "relevance_score": 0.8
+        }
+      },
+      {
+        "query": "What lifestyle changes and medications are needed to manage Type 2 Diabetes effectively?",
+        "response_preview": "To manage Type 2 Diabetes effectively, it's essential to combine lifestyle changes with medications. According to the medical knowledge base, Type 2 D...",
+        "confidence": 1.0,
+        "processing_time_ms": 6143.23,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 1916,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.9,
+          "completeness_score": 0.9,
+          "relevance_score": 0.9
+        }
+      },
+      {
+        "query": "Explain the difference between viral and bacterial infections and how treatments differ",
+        "response_preview": "The difference between viral and bacterial infections is crucial in determining the appropriate treatment approach. According to the medical knowledge...",
+        "confidence": 1.0,
+        "processing_time_ms": 6298.35,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 2144,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.7,
+          "completeness_score": 0.9,
+          "relevance_score": 0.8
+        }
+      },
+      {
+        "query": "A patient has multiple allergies. How do doctors select safe medications considering contraindications?",
+        "response_preview": "**Selecting Safe Medications for Patients with Multiple Allergies**\n\nWhen a patient has multiple allergies, doctors must carefully consider the potent...",
+        "confidence": 1.0,
+        "processing_time_ms": 6538.53,
+        "num_sources": 5,
+        "quality": {
+          "response_length": 2569,
+          "has_sources": true,
+          "num_sources": 5,
+          "clarity_score": 0.7,
+          "completeness_score": 0.9,
+          "relevance_score": 0.8
+        }
+      }
+    ],
+    "statistics": {
+      "average_time_ms": 4144.16,
+      "average_confidence": 1.0,
+      "average_relevance_score": 0.83,
+      "total_time_ms": 41441.63
+    }
+  },
+  "combined_statistics": {
+    "total_queries": 20,
+    "simple_queries": 10,
+    "complex_queries": 10,
+    "average_time_ms": 2962.1065,
+    "average_confidence": 1.0,
+    "average_relevance_score": 0.8649999999999999
+  }
+}
