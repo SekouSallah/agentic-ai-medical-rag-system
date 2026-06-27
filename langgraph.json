@@ -1,0 +1,65 @@
+{
+  "node_configs": [
+    {
+      "id": "retrieve",
+      "name": "Retrieve",
+      "description": "Vector similarity search for relevant medical documents",
+      "icon": "search"
+    },
+    {
+      "id": "reason",
+      "name": "Reason",
+      "description": "LLM analyzes query and retrieved context",
+      "icon": "brain"
+    },
+    {
+      "id": "select_tools",
+      "name": "Select Tools",
+      "description": "Intelligently choose tools based on query type",
+      "icon": "wrench"
+    },
+    {
+      "id": "generate",
+      "name": "Generate",
+      "description": "Generate comprehensive response with context",
+      "icon": "message"
+    },
+    {
+      "id": "validate",
+      "name": "Validate",
+      "description": "Quality assurance and confidence scoring",
+      "icon": "check"
+    }
+  ],
+  "graph": {
+    "entry_point": "retrieve",
+    "edges": [
+      {
+        "from": "retrieve",
+        "to": "reason"
+      },
+      {
+        "from": "reason",
+        "to": "select_tools"
+      },
+      {
+        "from": "select_tools",
+        "to": "generate"
+      },
+      {
+        "from": "generate",
+        "to": "validate"
+      },
+      {
+        "from": "validate",
+        "to": "END"
+      }
+    ]
+  },
+  "metadata": {
+    "name": "Medical RAG Agentic System",
+    "description": "Intelligent medical assistant using LangGraph",
+    "version": "0.1.0",
+    "author": "Sekou Sallah"
+  }
+}
